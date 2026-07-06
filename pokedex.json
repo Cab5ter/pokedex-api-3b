@@ -1,0 +1,28 @@
+{
+    "1": {
+        "nombre": "Rodrigo",
+        "tipo": [
+            "Tierra"
+        ],
+        "nivel": 23,
+        "habilidad": "Capa de tierra",
+        "movimientos": [
+            "Jugar"
+        ],
+        "ataque": 12,
+        "defensa": 13
+    },
+    "12": {
+        "nombre": "pedroso",
+        "tipo": [
+            "Fuego"
+        ],
+        "nivel": 1,
+        "habilidad": "enseñar",
+        "movimientos": [
+            "Mandar tarea :("
+        ],
+        "ataque": 0,
+        "defensa": 0
+    }
+}
